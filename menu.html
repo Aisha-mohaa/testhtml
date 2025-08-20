@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+  <nav class="bg-white border-b shadow">
+  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <div class="text-xl font-bold">Aisha</div>
+
+    <ul class="flex space-x-6 font-medium items-center">
+      <li><a href="./home.html" class="hover:text-red-500">Home</a></li>
+      <li><a href="./aboutme.html" class="hover:text-red-500">About me</a></li>
+      <li><a href="./aboutjus.html" class="hover:text-red-500">About JUS</a></li>
+      <li><a href="./xafada.html" class="hover:text-red-500">About xafada</a></li>
+      <li><a href="./menu.html" class="hover:text-red-500">Main</a></li>
+      <li><a href="./contact.html" class="hover:text-red-500">Contact</a></li>
+
+      <!-- CLICK-based Dropdown -->
+      <li class="relative">
+        <button id="dropdownButton" class="hover:text-red-500 focus:outline-none">Others</button>
+        <ul id="dropdownMenu" class="absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-40 z-50">
+          <li><a href="./paractice6.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 6</a></li>
+          <li><a href="./paractice7.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 7</a></li>
+          <li><a href="./paractice8.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 8</a></li>
+          <li><a href="./paractice8.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 9</a></li>
+           <li><a href="./paractice 9.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 9</a></li>
+          <li><a href="./paractice 10.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 10</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+
+<script>
+  const dropdownButton = document.getElementById("dropdownButton");
+  const dropdownMenu = document.getElementById("dropdownMenu");
+
+  dropdownButton.addEventListener("click", () => {
+    dropdownMenu.classList.toggle("hidden");
+  });
+
+  // Optional: hide dropdown if clicked outside
+  document.addEventListener("click", (event) => {
+    if (!dropdownButton.contains(event.target) && !dropdownMenu.contains(event.target)) {
+      dropdownMenu.classList.add("hidden");
+    }
+  });
+</script>
+<div class="container mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+
+    <!-- SIDEBAR -->
+    <aside class="md:col-span-1 bg-white p-4 rounded shadow space-y-4">
+      <ul class="space-y-2">
+        <li><a href="#" class="block py-2 hover:text-red-500">Kusaabsan good ah</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">chapter6</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">chapter7</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">chapter 8</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">chapter 9</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">chapter 10</a></li>
+      </ul>
+      <button class="bg-red-500 text-white px-4 py-2 rounded w-full">Read More</button>
+    </aside>
+
+    <!-- WELCOME SECTION -->
+    <main class="md:col-span-3 bg-white p-8 rounded shadow flex flex-col md:flex-row justify-between items-center">
+      <!-- Qaybta qoraalka -->
+      <div class="md:pr-10">
+        <h1 class="text-4xl font-bold text-gray-700 mb-2">Kusoo dhawoow pagkeyga</h1>
+        <h2 class="text-3xl font-bold text-green-500">AM website</h2>
+      </div>
+
+      <!-- Qaybta sawirka / logo -->
+      <div class="mt-6 md:mt-0 text-center">
+        <img src="./images/Black & Blue Minimalist Modern Initial Font Logo.png" alt="Logo" class="mx-auto mb-4 w-28 h-25 object-contain">
+        <h1 class="text-3xl font-extrabold text-black">Aisha</h1>
+        <p class="text-gray-500 font-semibold text-lg">Mohamed</p>
+      </div>
+    </main>
+
+  </div>
+
+  
+
+  <section class="py-10 px-4 bg-white text-gray-900 flex justify-center items-center min-h-screen">
+  <div class="bg-gray-100 shadow-lg rounded-2xl p-8 max-w-md text-center">
+    <!-- Sawirka -->
+    <img src="./images/ani.png" alt="Aisha Mohamed Elmi" 
+         class="rounded-full w-32 h-32 mx-auto mb-4 ring-4 ring-yellow-600" />
+
+    <!-- Magaca & ID -->
+    <h2 class="text-2xl font-bold mb-1">Aisha Mohamed Elmi</h2>
+    <p class="text-yellow-600 font-semibold mb-4">About me</p>
+
+    <!-- Qoraal gaaban -->
+    <p class="text-gray-700 leading-relaxed">
+      I’m a passionate Computer Science student at <span class="font-semibold text-blue-500">SNU</span>, 
+      currently specializing in <span class="text-blue-700">Full-stack development.</span> I believe in continuous learning, creativity, and building solutions that make a difference. 
+      Every line of code I write brings me closer to my dream of becoming a professional developer.
+    </p>
+  </div>
+</section>
+
+
+
+
+
+  
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white px-8 py-10 rounded-t-3xl">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+    
+    <!-- Contact Info -->
+    <div>
+      <h2 class="text-2xl font-bold mb-2">Aisha</h2>
+      <span class="bg-green-500 text-black text-sm px-2 py-1 rounded">Contact us:</span>
+      <p class="mt-2">
+        Email: 
+        <a href="mailto:aishamohamed81@gmail.com" class="underline text-blue-300">
+          aishamohamed81@gmail.com
+        </a>
+      </p>
+      <p>Telefoonka: +252 619689961</p>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="space-y-2 text-sm">
+      <ul class="flex space-x-6 font-medium">
+        <li><a href="./home.html" class="hover:text-red-300">Home</a></li>
+        <li><a href="./aboutme.html" class="hover:text-red-300">About me</a></li>
+        <li><a href="./aboutjus.html" class="hover:text-red-100">About JUS</a></li>
+        <li><a href="./xafada.html" class="hover:text-red-100">about xafada</a></li>
+        <li><a href="./contact.html" class="hover:text-red-300">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Email Form -->
+    <div class="bg-gray-800 p-6 rounded-lg">
+      <form>
+        <label for="email" class="block text-sm mb-2">Email</label>
+        <div class="flex items-center">
+          <input id="email" type="email" placeholder="Email" class="p-2 w-full rounded text-black mr-2" />
+        <button class="bg-green-500 text-white px-4 py-2 rounded">Join Me</button>
+
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="mt-10 border-t border-gray-600 pt-4 flex flex-col md:flex-row justify-between items-center text-sm">
+    <p>&copy; 2025 Aisha Mohamed Cilmi</p>
+   
+  </div>
+</footer>
+
+      
+</body>
+</html>

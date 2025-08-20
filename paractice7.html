@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aisha's Homepage</title>
+  <link rel="icon" href="./images/ani.png" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-200 min-h-screen">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white border-b shadow">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-xl font-bold">Aisha</div>
+      <ul class="flex space-x-6 font-medium items-center">
+        <li><a href="./home.html" class="hover:text-red-500">Home</a></li>
+        <li><a href="./aboutme.html" class="hover:text-red-500">About me</a></li>
+        <li><a href="./aboutjus.html" class="hover:text-red-500">About JUS</a></li>
+        <li><a href="./xafada.html" class="hover:text-red-500">About xafada</a></li>
+        <li><a href="./menu.html" class="hover:text-red-500">Main</a></li>
+
+        <li><a href="./contact.html" class="hover:text-red-500">Contact</a></li>
+        <li class="relative">
+          <button id="dropdownButton" class="hover:text-red-500 focus:outline-none">Others</button>
+          <ul id="dropdownMenu" class="absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-40 z-50">
+            <li><a href="./paractice6.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 6</a></li>
+            <li><a href="./paractice7.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 7</a></li>
+            <li><a href="./paractice8.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 8</a></li>
+            <li><a href="./paractice8.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 9</a></li>
+            <li><a href="./paractice 9.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 9</a></li>
+            <li><a href="./paractice 10.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 10</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <script>
+    const dropdownButton = document.getElementById("dropdownButton");
+    const dropdownMenu = document.getElementById("dropdownMenu");
+
+    dropdownButton.addEventListener("click", () => {
+      dropdownMenu.classList.toggle("hidden");
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!dropdownButton.contains(event.target) && !dropdownMenu.contains(event.target)) {
+        dropdownMenu.classList.add("hidden");
+      }
+    });
+  </script>
+
+  <div class="container mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+
+    <!-- SIDEBAR -->
+    <aside class="md:col-span-1 bg-white p-4 rounded shadow space-y-4">
+      <ul class="space-y-2">
+        <li><a href="#" class="block py-2 hover:text-red-500">Kusaabsan good</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">Kusabsan paractice 7</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">exercises</a></li>
+        <li><a href="#" class="block py-2 hover:text-red-500">Contact</a></li>
+      </ul>
+      <button class="bg-red-500 text-white px-4 py-2 rounded w-full">Read More</button>
+    </aside>
+
+    <!-- WELCOME SECTION -->
+    <main class="md:col-span-3 bg-white p-8 rounded shadow flex flex-col md:flex-row justify-between items-center">
+      <!-- Qaybta qoraalka -->
+      <div class="md:pr-10">
+        <h1 class="text-4xl font-bold text-gray-700 mb-2">Kusoo dhawoow pagkeyga</h1>
+        <h2 class="text-3xl font-bold text-green-500">AM website</h2>
+      </div>
+
+      <!-- Qaybta sawirka / logo -->
+      <div class="mt-6 md:mt-0 text-center">
+        <img src="./images/Black & Blue Minimalist Modern Initial Font Logo.png" alt="Logo" class="mx-auto mb-4 w-28 h-25 object-contain">
+        <h1 class="text-3xl font-extrabold text-black">Aisha</h1>
+        <p class="text-gray-500 font-semibold text-lg">Mohamed</p>
+      </div>
+    </main>
+
+  </div>
+   <div>
+    <h2 class="text-green-600 ml-12 font-bold ">halkan waxan kuso bandhigaya exerciselist-ga paractice7 </h2>
+   </div>
+
+
+  <!-- Exercise List Buttons -->
+  <div class="container mx-auto px-4 mt-6 flex gap-6">
+    <div id="exerciselist" class="space-y-2">
+      <button onclick="showContent(1)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.1</button>
+      <button onclick="showContent(2)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.2</button> 
+      <button onclick="showContent(3)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.3</button>
+      <button onclick="showContent(4)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.4</button>  
+      <button onclick="showContent(5)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.5</button> 
+      <button onclick="showContent(6)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.6</button>  
+      <button onclick="showContent(7)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.7</button>
+      <button onclick="showContent(8)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.8</button>
+      <button onclick="showContent(9)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.9</button>
+      <button onclick="showContent(10)" class="block bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500 w-full text-left">exercise 7.10</button>  
+      <!-- Waxaad ku dari kartaa exercises kale sida 6.5 iwm -->
+    </div>
+
+    <!-- Content Area -->
+    <div id="exerciseContent" class="mt-6 py-32 px-24 shadow hidden"></div>
+  </div>
+
+  <script>
+    function showContent(num) {
+      const content = document.getElementById("exerciseContent");
+      content.classList.remove("hidden");
+
+      if (num === 1) {
+        content.innerHTML = `
+        
+        <div>
+  <h3>Box 1</h3>
+  <div class="box bg-yellow-300 mb-4 w-60 h-56 border-4 border-dashed border-black">This is the first box.</div>
+</div>
+
+<div>
+  <div class="box w-40 h-32 border-4 border-black mb-16">
+    This is the second box.
+  </div>
+</div>
+
+
+        <div>
+        <h3>Box 2</h3>
+           <div class="relative h-64 w-full">
+        <div class="absolute top-0 left-0 bg-yellow-300 mb-4 w-60 h-56 border-4 border-dashed border-black">This is the first box.</div>
+        <div class="absolute top-10 left-10 w-40 h-32 border-4 border-black bg-white z-20">This is the second box.</div></div
+        
+        </div>
+
+        `;
+      } else if (num === 2) {
+        content.innerHTML = `
+          <h2 class="text-xl font-bold mb-2">Exercice 7.2</h2>
+          <h2 class="text-xl font-bold bg-pink-500 mb-2 bg-pink-300 py-8 px-6">Yellow Lady Slipper (Before)</h2>
+         <div class="bg-pink-300 py-12 px-6">
+          <img src="https://img.freepik.com/premium-photo/sweet-honeycombs-with-honey-wooden-drizzler-sunflowers-isolated-white_392895-479190.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" alt="Coffee House Logo" style="width: 200px; height: 200px; border-radius: 12px; object-fit: cover;" />
+         <p class="text-xl mb-2 ">The Yellow Lady Slipper grows in wooded areas and blooms in June each year. The flower is a member of the orchid family.</p>
+        </div>
+
+        <h2 class="text-xl ml-4 text-black">Be Green When Enjoying Wildflowers</h2>
+        <p class="mb-2 ml-2">Enjoy wild plants in their native surroundings. Protect their environment in all possible ways — support organizations dedicated to preserving their habitat.</p>
+        <hr/>
+
+        <h2 class="text-xl font-bold mb-2">Exercice 7.2</h2>
+        <h2 class="text-xl font-bold bg-pink-500 mb-2 bg-pink-300 py-8 px-6">Yellow Lady Slipper (After)</h2>
+        <div class="bg-pink-300 py-12 px-6">
+        <div class="flex gap-3">
+         <img src="https://img.freepik.com/premium-photo/sweet-honeycombs-with-honey-wooden-drizzler-sunflowers-isolated-white_392895-479190.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" alt="Coffee House Logo" style="width: 200px; height: 200px; border-radius: 12px; object-fit: cover;" />
+        <div>
+          <p class="text-xl mb-2 bg-pink-500">The Yellow Lady Slipper grows in wooded areas and blooms in June each year. The flower is a member of the orchid family.</p>
+          <h2 class="text-2xl ml-4 bg-gray-400 mt-6 mr-12  pt-3 px-5 p-9  text-black ">Be Green When Enjoying Wildflowers</h2>
+          </div>
+        </div>
+
+        <p class="mb-2 bg-gray-400 bg-none mt-8 p-24 ml-2">Enjoy wild plants in their native surroundings. Protect their environment in all possible ways — support organizations dedicated to preserving their habitat.</p>
+        <hr/>
+        
+         
+        
+
+        `;
+      } else if (num === 3) {
+        content.className = "bg-red-200 p-4 mt-4 rounded";
+
+        content.innerHTML = `
+        
+        <div class="rounded-l-sm bg-white p-24 py-16">
+        <h2 class="text-xl font-bold mb-2">Exercice 7.3</h2>
+        <h2 class="text-xl ml-4 font-bold mb-2">Layout Example (Before)</h2>
+        <ul class="flex space-x-6 font-medium items-center">
+         <li><a href="./home.html" class="text-blue-500 underline">Home</a></li>
+         <li><a href="#" class="hover:text-blue-500 underline">page 1</a></li>
+         <li><a href="#" class="hover:text-blue-500 underline">page 2</a></li>
+        </ul>
+        <h2 class="text-xl ml-4 font-bold mb-2">Page Heading</h2>
+        <p>This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. <br/> This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. <br/> This is a sentence. This is a sentence. This is a sentence. This is a sentence.</p>
+        
+        <p class="mb-8">Copyright © 2025</p>
+        </div>
+        <hr>
+
+        <div class="rounded-lg  ">
+        <h2 class="text-xl font-bold mb-2">Exercice 7.3</h2>
+        <h2 class="text-xl bg-red-500 p-3 ml-4 font-bold mb-2">Layout Example (After)</h2>
+       <div class="flex font-medium items-start gap-6 px-6 py-4">
+  <!-- Qeybta bidix: Links -->
+  <div class="w-1/4">
+    <ul class="space-y-1">
+      <li><a href="./home.html" class="text-blue-500 underline">Home</a></li>
+      <li><a href="#" class="hover:text-blue-500 underline">Page 1</a></li>
+      <li><a href="#" class="hover:text-blue-500 underline">Page 2</a></li>
+    </ul>
+  </div>
+
+  <!-- Qeybta midig: Qoraal -->
+  <div class="w-3/4">
+    <h2 class="text-xl font-bold mb-2">Page Heading</h2>
+    <p class="leading-relaxed">
+      This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence.
+      This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence.
+      This is a sentence. This is a sentence. This is a sentence. <br />
+      This is a sentence. This is a sentence. This is a sentence. This is a sentence. This is a sentence. <br />
+      This is a sentence. This is a sentence. This is a sentence. This is a sentence.
+    </p>
+  </div>
+</div>
+
+        <p class="mb-4 bg-red-500 text-center p-3">Copyright © 2025</p>
+        </div>
+        <hr>
+
+       </div>
+
+        `;
+      } else if (num === 4) {
+        content.className = "bg-red-200 p-4 mt-4 rounded";
+
+        content.innerHTML = `
+        <h2 class="text-xl font-bold mb-2">Exercice 6.4</h2>
+        <div class="flex gap-2 bg-gray-400" >
+        <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" alt="Coffee House Logo" style="width: 200px; height: 200px; border-radius: 12px; object-fit: cover;" />
+        <h2 class="text-xl ml-4 font-bold text-red-500 mb-9">Lighthouse Bistro (Before)</h2>
+        </div>
+         <ul class="mb-3 flex gap-3">
+         <li><a href="./home.html" class="text-blue-500 underline">Home</a></li>
+         <li><a href="#" class="text-blue-500 underline">direction</a></li>
+         <li><a href="./menu.html" class="hover:text-blue-500 underline">menu</a></li>
+         <li><a href="./contact.html" class="hover:text-blue-500 underline">contact</a></li>
+        </ul>
+
+
+<div class="flex gap-6 px-6 py-4 items-start border rounded-2xl ml-16 bg-white">
+  <!-- Qoraalka bidix -->
+  <div class="space-y-4 max-w-2xl">
+    <h2 class="text-xl font-bold">Exercice 7.3</h2>
+
+    <h2 class="text-xl text-red-500 font-bold">Locally Roasted Free-Trade Coffee</h2>
+    <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+
+    <h2 class="text-xl font-bold">Specialty Pastries</h2>
+    <p>Enjoy a selection of our fresh baked, organic pastries, including fresh fruit muffins, scones, croissants, and cinnamon rolls.</p>
+
+    <h2 class="text-xl text-red-500  font-bold">Lunchtime is Anytime</h2>
+    <p>Savor delicious wraps and sandwiches on hearty, whole grain breads with locally grown salad, fruit, and vegetables.</p>
+    <h2 class="text-xl text-red-500 text-red-500 font-bold">Panoramic View</h2>
+    <p>Take in some scenery! The top of our lighthouse offers a panoramic view of the countryside. Challenge your friends to climb our 100-stair tower.</p>
+
+    <p class="text-center">Copyright © 2020 Your Name Here</p>
+    <hr />
+  </div>
+
+
+
+  <!-- Sawirka midig -->
+  <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" 
+       alt="Coffee House Logo" 
+       style="width: 400px; height: 400px; border-radius: 12px; object-fit: cover;" />
+</div>
+        
+        <h2 class="text-xl font-bold mb-2">Exercice 7.4</h2>
+        <div class="flex gap-2 bg-gray-400" >
+        <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" alt="Coffee House Logo" style="width: 200px; height: 200px; border-radius: 12px; object-fit: cover;" />
+        <h2 class="text-xl ml-4 font-bold text-red-500 mb-9">Lighthouse Bistro (Before)</h2>
+        </div>
+         <ul class="mb-3">
+         <li><a href="./home.html" class="text-blue-500 underline">Home</a></li>
+         <li><a href="./menu.html" class="hover:text-blue-500 underline">menu</a></li>
+         <li><a href=".#" class="hover:text-blue-500 underline">direction</a></li>
+         <li><a href="./contact.html" class="hover:text-blue-500 underline">contact</a></li>
+        </ul>
+
+
+<div class="flex gap-6 px-6 py-4 items-start border rounded-2xl ml-16 bg-white">
+  <!-- Qoraalka bidix -->
+  <div class="space-y-4 max-w-2xl">
+    <h2 class="text-xl font-bold">Exercice 6.3</h2>
+
+    <h2 class="text-xl text-red-500 font-bold">Locally Roasted Free-Trade Coffee</h2>
+    <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+
+    <h2 class="text-xl font-bold">Specialty Pastries</h2>
+    <p>Enjoy a selection of our fresh baked, organic pastries, including fresh fruit muffins, scones, croissants, and cinnamon rolls.</p>
+
+    <h2 class="text-xl text-red-500  font-bold">Lunchtime is Anytime</h2>
+    <p>Savor delicious wraps and sandwiches on hearty, whole grain breads with locally grown salad, fruit, and vegetables.</p>
+    <h2 class="text-xl text-red-500 text-red-500 font-bold">Panoramic View</h2>
+    <p>Take in some scenery! The top of our lighthouse offers a panoramic view of the countryside. Challenge your friends to climb our 100-stair tower.</p>
+
+    <p class="text-center">Copyright © 2020 Your Name Here</p>
+    <hr />
+  </div>
+
+  <!-- Sawirka midig -->
+  <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" 
+       alt="Coffee House Logo" 
+       style="width: 400px; height: 400px; border-radius: 12px; object-fit: cover;" />
+</div>
+        
+
+         
+        `;
+      } else if (num === 5) {
+        content.className = "bg-pink-400 p-4 mt-4 rounded";
+
+        content.innerHTML = `
+        <h2 class="text-xl font-bold mb-2">Exercice 7.5</h2>
+        <div class="flex gap-2 bg-gray-400" >
+        <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" alt="Coffee House Logo" style="width: 200px; height: 200px; border-radius: 12px; object-fit: cover;" />
+        <h2 class="text-xl ml-4 font-bold text-red-500 mb-9">Lighthouse Bistro (Before)</h2>
+        </div>
+        <div class=" bg-gray-300 px-6 py-3">
+         <ul >
+         <li><a href="./home.html" class="text-blue-500 underline">Home</a></li>
+         <li><a href="#" class="text-blue-500 underline">direction</a></li>
+         <li><a href="./menu.html" class="hover:text-blue-500 underline">menu</a></li>
+         <li><a href="./contact.html" class="hover:text-blue-500 underline">contact</a></li>
+        </ul>
+        </div>
+
+
+<div class="flex gap-6 px-6 py-4 items-start border rounded-2xl ml-16 bg-white">
+  <!-- Qoraalka bidix -->
+  <div class="space-y-4 max-w-2xl">
+    <h2 class="text-xl font-bold">Exercice 7.3</h2>
+
+    <h2 class="text-xl text-red-500 font-bold">Locally Roasted Free-Trade Coffee</h2>
+    <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+
+    <h2 class="text-xl font-bold">Specialty Pastries</h2>
+    <p>Enjoy a selection of our fresh baked, organic pastries, including fresh fruit muffins, scones, croissants, and cinnamon rolls.</p>
+
+    <h2 class="text-xl text-red-500  font-bold">Lunchtime is Anytime</h2>
+    <p>Savor delicious wraps and sandwiches on hearty, whole grain breads with locally grown salad, fruit, and vegetables.</p>
+    <h2 class="text-xl text-red-500 text-red-500 font-bold">Panoramic View</h2>
+    <p>Take in some scenery! The top of our lighthouse offers a panoramic view of the countryside. Challenge your friends to climb our 100-stair tower.</p>
+
+    <p class="bg-gray-400 ">Copyright © 2020 Your Name Here</p>
+    <hr />
+  </div>
+
+  <!-- Sawirka midig -->
+      <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" 
+       alt="Coffee House Logo" 
+       style="width: 400px; height: 400px; border-radius: 12px; object-fit: cover;" />
+</div>
+
+        
+        <header class=" bg-gray-400 py-4 flex items-center">
+          <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" alt="Lighthouse" class="w-32 h-32 ml-4 object-cover" />
+          <h1 class="text-4xl font-bold text-blue-900 ml-4">Lighthouse Island Bistro (After)</h1>
+        </header>
+
+        <!-- Main Section -->
+        <main class="bg-white p-6 flex flex-col md:flex-row justify-between">
+          
+          <!-- Left Text -->
+          <section class="md:w-3/4 space-y-6 pr-4">
+            <div>
+              <h2 class="text-lg font-bold text-blue-900">Locally Roasted Free-Trade Coffee</h2>
+              <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+            </div>
+            <div>
+              <h2 class="text-lg font-bold text-blue-900">Specialty Pastries</h2>
+              <p>Enjoy a selection of our fresh-baked, organic pastries, including fresh-fruit muffins, scones, croissants, and cinnamon rolls.</p>
+            </div>
+            <div>
+              <h2 class="text-lg font-bold text-blue-900">Lunchtime is Anytime</h2>
+              <p>Savor delicious wraps and sandwiches on hearty, whole-grain breads with locally-grown salad, fruit, and vegetables.</p>
+            </div>
+            <div>
+              <h2 class="text-lg font-bold text-blue-900">Panoramic View</h2>
+              <p>The top of our lighthouse offers a panoramic view of the countryside. Challenge your friends to climb our 100-stair tower.</p>
+              
+              </div>
+                       
+              </section>
+
+               </div>
+     <!-- Sawirka midig -->
+      <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" alt="Coffee House Logo" style="width: 400px; height: 400px; border-radius: 12px; object-fit: cover;" />
+      </div>
+
+          <!-- Right Navigation & Image -->
+          <aside class="md:w-1/6 bg-blue-200 p-3 mb-24 text-right flex flex-col justify-between items-end md:mt-0">
+            <nav class="space-y-2 text-white font-bold w-full list-none">
+             <li><a href="./home.html" class="text-blue-500 underline">Home</a></li>
+             <li><a href="#" class="text-blue-500 underline">direction</a></li>
+            <li><a href="./menu.html" class="hover:text-blue-500 underline">menu</a></li>
+            <li><a href="./contact.html" class="hover:text-blue-500 underline">contact</a></li>
+            </nav>
+            </aside>
+          
+            </main>
+        <!-- Footer -->
+        <footer class=" bg-gray-400 text-center text-sm py-2 mt-4">
+          Copyright © 2020
+        </footer>
+        
+
+         
+        `;
+     } else if (num === 6) {
+  content.className = "bg-purple-200 p-4 mt-4 rounded";
+
+  content.innerHTML = `      
+        <div class="bg-[#b3c7e6] text-[#000066] w-full max-w-[1400px] mx-auto min-w-[940px]">
+
+    <!-- Header -->
+    <header class="bg-[#869dc7] text-[#00005D] text-[150%] p-4 pl-40 h-[130px] bg-no-repeat bg-[url('lighthouselogo.jpg')] flex items-center">
+      <h1 class="text-2xl font-bold">Lighthouse Island Bistro</h1>
+    </header>
+
+    <!-- Navbar with toggle button for mobile -->
+    <nav class="bg-[#b3c7e6] border-b border-[#000066] md:flex md:flex-col md:w-[150px] float-left p-4">
+      <button id="menuToggle" class="md:hidden bg-[#869dc7] text-white px-3 py-1 rounded mb-2">Menu</button>
+      <ul id="menu" class="hidden md:block space-y-2">
+        <li><a href="index.html" class="text-blue-900 hover:underline">Home</a></li>
+        <li><a href="rooms.html" class="text-blue-900 hover:underline">Menu</a></li>
+        <li><a href="directions.html" class="text-blue-900 hover:underline">Directions</a></li>
+        <li><a href="contact.html" class="text-blue-900 hover:underline">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main class="ml-0 md:ml-[155px] bg-white text-black block">
+      <div class="p-6">
+        <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="250" height="355" alt="Lighthouse Island" class="float-right m-4" />
+        
+        <h2 class="text-[#869dc7] font-sans text-xl mt-4 mb-2">Locally Roasted Free-Trade Coffee</h2>
+        <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+
+        <h2 class="text-[#869dc7] font-sans text-xl mt-6 mb-2">Specialty Pastries</h2>
+        <p>Enjoy a selection of our fresh-baked, organic pastries, including muffins, scones, croissants, and cinnamon rolls.</p>
+
+        <h2 class="text-[#869dc7] font-sans text-xl mt-6 mb-2">Lunchtime is Anytime</h2>
+        <p>Savor delicious wraps and sandwiches on hearty, whole-grain breads with locally-grown salad, fruit, and vegetables.</p>
+
+        <h2 class="text-[#869dc7] font-sans text-xl mt-6 mb-2">Panoramic View</h2>
+        <p>Take in some scenery! The top of our lighthouse offers a panoramic view. Challenge your friends to climb the 100-stair tower.</p>
+      </div>
+
+      <!-- Footer -->
+      <footer class="text-center text-xs py-5 clear-both">
+        Copyright &copy; 2020
+      </footer>
+    </main>
+  </div>
+
+
+
+
+
+        `;
+      } else if (num === 7) {
+        content.innerHTML = `
+<div class="mx-auto w-[80%] min-w-[940px] bg-[#B3C7E6] text-[#000066]">
+    <header class="bg-[#869DC7] text-[#00005D] text-[150%] p-4 pl-[155px] h-[130px] bg-no-repeat bg-[url('lighthouselogo.jpg')] flex items-center">
+      <h1 class="text-2xl font-bold">Lighthouse Island Bistro</h1>
+    </header>
+
+    <div class="flex">
+      <main class="bg-white text-black p-5 w-full overflow-auto">
+        <h2 class="text-[#869DC7] text-xl font-semibold">Locally Roasted Free-Trade Coffee</h2>
+        <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+
+        <h2 class="text-[#869DC7] text-xl font-semibold mt-4">Specialty Pastries</h2>
+        <p>
+          Enjoy a selection of our fresh-baked, organic pastries, including 
+          fresh-fruit muffins, scones, croissants, and cinnamon rolls.
+        </p>
+        <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="250" height="355" alt="Lighthouse Island" class="float-right m-2 rounded shadow" />
+
+        <h2 class="text-[#869DC7] text-xl font-semibold mt-4">Lunchtime is Anytime</h2>
+        <p>
+          Savor delicious wraps and sandwiches on hearty, whole-grain breads with
+          locally-grown salad, fruit, and vegetables.
+        </p>
+
+        <h2 class="text-[#869DC7] text-xl font-semibold mt-4">Panoramic View</h2>
+        <p>Take in some scenery!</p>
+        <p>
+          The top of our lighthouse offers a panoramic view of the countryside.
+          Challenge your friends to climb our 100-stair tower.
+        </p>
+      </main>
+
+      <nav class="w-[150px] font-bold tracking-wide">
+        <ul class="list-none m-0 p-0">
+          <li>
+            <a href="index.html"
+              class="block p-5 bg-[#B3C7E6] border-b border-white text-white hover:text-[#869DC7] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="rooms.html"
+              class="block p-5 bg-[#B3C7E6] border-b border-white text-white hover:text-[#869DC7] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+              Menu
+            </a>
+          </li>
+          <li>
+            <a href="map.html"
+              class="block p-5 bg-[#B3C7E6] border-b border-white text-white hover:text-[#869DC7] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+              Map
+            </a>
+          </li>
+          <li>
+            <a href="contact.html"
+              class="block p-5 bg-[#B3C7E6] border-b border-white text-white hover:text-[#869DC7] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+              Contact
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <footer class="text-xs text-center p-4 bg-[#869DC7] clear-both">
+      Copyright &copy; 2020
+    </footer>
+  </div>
+
+        `;
+      } else if (num === 8) {
+        content.innerHTML = `
+      <div class="max-w-4xl mx-auto bg-blue-100 text-blue-900 p-6 rounded-lg shadow-md print:shadow-none print:p-0">
+    <header class="mb-6">
+      <h1 class="text-3xl font-bold text-center">Lighthouse Island Bistro</h1>
+    </header>
+
+    <nav class="mb-6 bg-white p-4 rounded-lg shadow print:shadow-none print:bg-transparent print:p-0">
+      <ul class="flex flex-col sm:flex-row gap-4 justify-center text-blue-700 font-medium">
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="rooms.html" class="hover:underline">Menu</a></li>
+        <li><a href="directions.html" class="hover:underline">Directions</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="space-y-6">
+      <section>
+        <h2 class="text-2xl font-semibold">Locally Roasted Free-Trade Coffee</h2>
+        <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold">Specialty Pastries</h2>
+        <p>
+          Enjoy a selection of our fresh-baked, organic pastries, including
+          fresh-fruit muffins, scones, croissants, and cinnamon rolls.
+        </p>
+        <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="250" height="355" alt="Lighthouse Island" class="float-right ml-4 mb-4 rounded-lg shadow print:float-none print:mx-auto print:my-4" />
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold">Lunchtime is Anytime</h2>
+        <p>
+          Savor delicious wraps and sandwiches on hearty, whole-grain breads with
+          locally-grown salad, fruit, and vegetables.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold">Panoramic View</h2>
+        <p>Take in some scenery!</p>
+        <p>
+          The top of our lighthouse offers a panoramic view of the countryside.
+          Challenge your friends to climb our 100-stair tower.
+        </p>
+      </section>
+    </main>
+
+    <footer class="mt-6 text-center text-sm text-blue-800 print:mt-4 print:text-black">
+      Copyright &copy; 2020
+    </footer>
+  </div>
+         
+        `;
+      } else if (num === 9) {
+        content.innerHTML = `
+        
+     
+           
+        <div class="flex min-h-[calc(100vh-130px)]">
+    <main class="bg-white text-black p-5 w-full overflow-auto">
+      <h2 class="text-[#869DC7] text-xl font-semibold">Locally Roasted Free-Trade Coffee</h2>
+      <p>Indulge in the aroma of freshly ground roast coffee. Specialty drinks are available hot or cold.</p>
+
+      <h2 class="text-[#869DC7] text-xl font-semibold mt-4">Specialty Pastries</h2>
+      <p>
+        Enjoy a selection of our fresh-baked, organic pastries, including 
+        fresh-fruit muffins, scones, croissants, and cinnamon rolls.
+      </p>
+      <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740"
+           width="250" height="355" alt="Lighthouse Island"
+           class="float-right m-2 rounded shadow" />
+
+      <h2 class="text-[#869DC7] text-xl font-semibold mt-4">Lunchtime is Anytime</h2>
+      <p>
+        Savor delicious wraps and sandwiches on hearty, whole-grain breads with
+        locally-grown salad, fruit, and vegetables.
+      </p>
+
+      <h2 class="text-[#869DC7] text-xl font-semibold mt-4">Panoramic View</h2>
+      <p>Take in some scenery!</p>
+      <p>
+        The top of our lighthouse offers a panoramic view of the countryside.
+        Challenge your friends to climb our 100-stair tower.
+      </p>
+    </main>
+
+    <nav class="w-[150px] font-bold tracking-wide bg-[#B3C7E6]">
+      <ul class="list-none m-0 p-0 h-full">
+        <li>
+          <a href="index.html"
+            class="block p-5 border-b border-white text-white hover:text-[#000066] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="rooms.html"
+            class="block p-5 border-b border-white text-white hover:text-[#000066] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+            Menu
+          </a>
+        </li>
+        <li>
+          <a href="map.html"
+            class="block p-5 border-b border-white text-white hover:text-[#000066] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+            Map
+          </a>
+        </li>
+        <li>
+          <a href="contact.html"
+            class="block p-5 border-b border-white text-white hover:text-[#000066] hover:bg-[#EAEAEA] bg-[url('sprites.gif')] bg-no-repeat bg-right hover:bg-[position:right_-100px]">
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <footer class="text-xs text-center p-4 bg-[#869DC7] clear-both">
+    Copyright &copy; 2020
+  </footer>
+</div>
+
+         
+        `;
+      } else if (num === 10) {
+
+        content.innerHTML = `
+        <h1 class="text-3xl font-bold mb-6">Image Gallery</h1>
+
+  <div id="gallery" class="relative">
+    <ul class="w-[280px] list-none m-0 p-0">
+      <li class="inline float-left p-2 group relative">
+        <a href="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" class="no-underline text-gray-800 italic relative">
+          <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="100" height="75" alt="Golden Gate Bridge" />
+          <span class="hidden group-hover:block absolute top-0 left-[300px] text-center z-10 bg-white shadow-lg p-2">
+            <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="250" height="150" alt="Golden Gate Bridge" />
+            <br />Golden Gate Bridge
+          </span>
+        </a>
+      </li>
+
+      <li class="inline float-left p-2 group relative">
+        <a href="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" class="no-underline text-gray-800 italic relative">
+          <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="100" height="75" alt="California Beach" />
+          <span class="hidden group-hover:block absolute top-0 left-[300px] text-center z-10 bg-white shadow-lg p-2">
+            <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="250" height="150" alt="California Beach" />
+            <br />California Beach
+          </span>
+        </a>
+      </li>
+
+      <li class="inline float-left p-2 group relative">
+        <a href="" class="no-underline text-gray-800 italic relative">
+          <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="100" height="75" alt="Rocky Shoreline" />
+          <span class="hidden group-hover:block absolute top-0 left-[300px] text-center z-10 bg-white shadow-lg p-2">
+            <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="250" height="150" alt="Rocky Shoreline" />
+            <br />Rocky Shoreline
+          </span>
+        </a>
+      </li>
+
+      <li class="inline float-left p-2 group relative">
+        <a href="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" class="no-underline text-gray-800 italic relative">
+          <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="100" height="75" alt="Pacific Sunset" />
+          <span class="hidden group-hover:block absolute top-0 left-[300px] text-center z-10 bg-white shadow-lg p-2">
+            <img src="https://img.freepik.com/premium-photo/disposable-cup-with-coffee-splash_1004890-5060.jpg?ga=GA1.1.503330755.1744010410&semt=ais_hybrid&w=740" width="250" height="150" alt="Pacific Sunset" />
+            <br />Pacific Sunset
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+     
+        `;
+      } else if (num === 11) {
+        content.className = "bg-yellow-300 p-4 mt-4 rounded";
+
+        content.innerHTML = `
+     
+        `;
+      } else {
+        content.innerHTML = `<p>Exercise-kan lama heli karo.</p>`;
+      }
+    }
+  </script>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white px-8 py-10 rounded-t-3xl mt-10">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+    
+    <!-- Contact Info -->
+    <div>
+      <h2 class="text-2xl font-bold mb-2">Aisha</h2>
+      <span class="bg-green-500 text-black text-sm px-2 py-1 rounded">Contact us:</span>
+      <p class="mt-2">
+        Email: 
+        <a href="mailto:aishamohamed81@gmail.com" class="underline text-blue-300">
+          aishamohamed81@gmail.com
+        </a>
+      </p>
+      <p>Telefoonka: +252 619689961</p>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="space-y-2 text-sm">
+      <ul class="flex space-x-6 font-medium">
+        <li><a href="./home.html" class="hover:text-red-300">Home</a></li>
+        <li><a href="./aboutme.html" class="hover:text-red-300">About me</a></li>
+        <li><a href="./aboutjus.html" class="hover:text-red-100">About JUS</a></li>
+        <li><a href="./xafada.html" class="hover:text-red-100">about xafada</a></li>
+        <li><a href="./contact.html" class="hover:text-red-300">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Email Form -->
+    <div class="bg-gray-800 p-6 rounded-lg">
+      <form>
+        <label for="email" class="block text-sm mb-2">Email</label>
+        <div class="flex items-center">
+          <input id="email" type="email" placeholder="Email" class="p-2 w-full rounded text-black mr-2" />
+          <button type="submit" class="bg-lime-400 text-black font-semibold px-1 py-2 rounded">Join Me</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="mt-10 border-t border-gray-600 pt-4 flex flex-col md:flex-row justify-between items-center text-sm">
+    <p>&copy; 2025 Aisha Mohamed Cilmi</p>
+   
+  </div>
+</footer>
+
+
+</body>
+</html>

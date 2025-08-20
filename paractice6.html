@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aisha's Homepage</title>
+  <link rel="icon" href="./images/ani.png" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-200 min-h-screen">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white border-b shadow sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-xl font-bold">Aisha</div>
+      <ul class="flex space-x-6 font-medium items-center">
+        <li><a href="./home.html" class="hover:text-red-500">Home</a></li>
+        <li><a href="./aboutme.html" class="hover:text-red-500">About me</a></li>
+        <li><a href="./aboutjus.html" class="hover:text-red-500">About JUS</a></li>
+        <li><a href="./xafada.html" class="hover:text-red-500">About xafada</a></li>
+        <li><a href="./menu.html" class="hover:text-red-500">Main</a></li>
+        <li><a href="./contact.html" class="hover:text-red-500">Contact</a></li>
+        <li class="relative">
+          <button id="dropdownButton" class="hover:text-red-500 focus:outline-none">Others</button>
+          <ul id="dropdownMenu" class="absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-40 z-50">
+            <li><a href="./paractice6.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 6</a></li>
+            <li><a href="./paractice7.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 7</a></li>
+            <li><a href="./paractice8.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 8</a></li>
+            <li><a href="./paractice9.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 9</a></li>
+            <li><a href="./paractice10.html" class="block px-4 py-2 hover:bg-gray-100">Paractice 10</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <div class="container mx-auto px-4 py-10">
+    <h2 class="text-green-600 font-bold text-xl mb-4">Halkan waxaan kusoo bandhigaya Exercise-list-ka Practice 6</h2>
+
+    <!-- EXERCISE BUTTONS -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+      <button onclick="showContent(1)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.1</button>
+      <button onclick="showContent(2)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.2</button>
+      <button onclick="showContent(3)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.3</button>
+      <button onclick="showContent(4)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.4</button>
+      <button onclick="showContent(5)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.5</button>
+      <button onclick="showContent(6)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.6</button>
+      <button onclick="showContent(7)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.7</button>
+      <button onclick="showContent(8)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.8</button>
+      <button onclick="showContent(9)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.9</button>
+      <button onclick="showContent(10)" class="bg-purple-800 text-white px-4 py-2 rounded hover:bg-purple-500">Exercise 6.10</button>
+    </div>
+
+    <!-- CONTENT AREA -->
+    <div id="exerciseContent" class="bg-white rounded shadow p-6 hidden"></div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white px-8 py-10 rounded-t-3xl mt-10">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+      <div>
+        <h2 class="text-2xl font-bold mb-2">Aisha</h2>
+        <span class="bg-green-500 text-black text-sm px-2 py-1 rounded">Contact us:</span>
+        <p class="mt-2">Email: <a href="mailto:aishamohamed81@gmail.com" class="underline text-blue-300">aishamohamed81@gmail.com</a></p>
+        <p>Telefoonka: +252 619689961</p>
+      </div>
+      <div class="space-y-2 text-sm">
+        <ul class="flex space-x-6 font-medium">
+          <li><a href="./home.html" class="hover:text-red-300">Home</a></li>
+          <li><a href="./aboutme.html" class="hover:text-red-300">About me</a></li>
+          <li><a href="./aboutjus.html" class="hover:text-red-100">About JUS</a></li>
+          <li><a href="./xafada.html" class="hover:text-red-100">About xafada</a></li>
+          <li><a href="./contact.html" class="hover:text-red-300">Contact</a></li>
+        </ul>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg">
+        <form>
+          <label for="email" class="block text-sm mb-2">Email</label>
+          <div class="flex items-center">
+            <input id="email" type="email" placeholder="Email" class="p-2 w-full rounded text-black mr-2" />
+            <button type="submit" class="bg-lime-400 text-black font-semibold px-1 py-2 rounded">Join Me</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="mt-10 border-t border-gray-600 pt-4 text-center text-sm">
+      <p>&copy; 2025 Aisha Mohamed Cilmi</p>
+    </div>
+  </footer>
+
+  <!-- DROPDOWN + CONTENT SCRIPT -->
+  <script>
+    const dropdownButton = document.getElementById("dropdownButton");
+    const dropdownMenu = document.getElementById("dropdownMenu");
+    const content = document.getElementById("exerciseContent");
+
+    dropdownButton.addEventListener("click", () => {
+      dropdownMenu.classList.toggle("hidden");
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!dropdownButton.contains(e.target) && !dropdownMenu.contains(e.target)) {
+        dropdownMenu.classList.add("hidden");
+      }
+    });
+
+    function showContent(num) {
+      content.classList.remove("hidden");
+      content.innerHTML = `<h2 class="text-xl font-bold">Exercise 6.${num}</h2><p class="mt-2">Waxaad halkan ku muujin kartaa content-ka ee Exercise ${num} sida aad rabto (sawir, qoraal, ama divs).</p>`;
+    }
+  </script>
+</body>
+</html>
